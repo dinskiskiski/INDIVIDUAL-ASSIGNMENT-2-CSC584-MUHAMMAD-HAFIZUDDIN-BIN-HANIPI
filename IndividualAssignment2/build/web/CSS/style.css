@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body 
+{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f0e6ff 0%, #764ba2 100%); 
+    min-height: 100vh; 
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    overflow-x: hidden; 
+}
+
+.container 
+{
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 20px 40px; 
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    width: 400px;
+    max-width: 90%;
+    text-align: center;
+    max-height: 98vh;
+    overflow-y: hidden; 
+}
+
+h1 
+{
+    color: #4a4a4a;
+    margin-bottom: 20px;
+}
+
+.form-group 
+{
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label 
+{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #764ba2;
+}
+
+input[type="text"], input[type="email"], textarea, select 
+{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+    background: #ebebeb;
+}
+
+input[type="submit"] 
+{
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover 
+{
+    background: #5b3a82;
+}
+
+
+.profile-card 
+{
+    border-top: 5px solid #764ba2;
+    padding: 20px 40px; 
+}
+
+.profile-detail 
+{
+    background: #ebebeb;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.profile-detail strong 
+{
+    color: #764ba2;
+}
+
+textarea 
+{
+    resize: none; 
+}
